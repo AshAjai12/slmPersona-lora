@@ -1,3 +1,5 @@
+> **Snapshot note:** This is a selective snapshot of the `lora-shared-personal` branch of `farhanishmam/slmPersona`. Original Git history and raw runs are not included; some linked artifacts are also omitted.
+
 # twin2k-slm — Zero-Shot SLM Replication on Twin-2K-500
 
 ## LoRA experiments (shared and personal adapters)
